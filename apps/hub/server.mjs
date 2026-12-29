@@ -1,5 +1,7 @@
 // MONO overview: one page with the figures of the business apps and the way into each. Mounted by the backoffice suite only.
 // It owns no data: every figure comes from the app that keeps it. Makes no outside request.
+import { chosenProfile } from "../../../shared/node/active-profile.mjs";
+import { dirname } from "node:path";
 import { existsSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -86,7 +88,7 @@ export async function overview(profile, day = today()) {
 }
 
 async function api(req, res, path) {
-  if (path === "/api/profiles" && req.method === "GET") return send(res, 200, { profiles: await profiles(), demo: DEMO, default: (await hasOwn()) ? "main" : DEMO });
+  if (path === "/api/profiles" && req.method === "GET") return send(res, 200, { profiles: await profiles(), demo: DEMO, default: chosenProfile(dirname(appFolder("hub"))) ?? ((await hasOwn()) ? "main" : DEMO) });
   if (path !== "/api/overview" || req.method !== "POST") return send(res, 404, { error: "Not found" });
   const profile = String((await readJson(req, 1024)).profile || "main");
   if (!(await profiles()).includes(profile)) return send(res, 400, { error: "Bad profile" });

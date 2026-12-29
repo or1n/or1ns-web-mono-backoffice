@@ -1,5 +1,7 @@
 // Business finance: the one business bank account. The bank export reader is the personal Finance one; the screens and the meaning of a
 // line are the business's own. Mounted by the backoffice suite only. Makes no outside request.
+import { chosenProfile } from "../../../shared/node/active-profile.mjs";
+import { dirname } from "node:path";
 import { existsSync } from "node:fs";
 import { readdir } from "node:fs/promises";
 import { resolve } from "node:path";
@@ -101,7 +103,7 @@ const ROUTES = {
 };
 
 async function api(req, res, path) {
-  if (path === "/api/profiles" && req.method === "GET") return send(res, 200, { profiles: await profiles(), demo: DEMO, default: existsSync(store.fileOf("main")) ? "main" : DEMO });
+  if (path === "/api/profiles" && req.method === "GET") return send(res, 200, { profiles: await profiles(), demo: DEMO, default: chosenProfile(dirname(DATA)) ?? (existsSync(store.fileOf("main")) ? "main" : DEMO) });
   const route = ROUTES[path];
   if (!route || req.method !== "POST") return send(res, 404, { error: "Not found" });
   const body = await readJson(req, UPLOAD_LIMIT);
