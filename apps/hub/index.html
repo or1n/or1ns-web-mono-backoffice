@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="The business at a glance, on this PC only.">
+<meta name="color-scheme" content="light dark">
+<title>Overview</title>
+<script src="/shared/js/boot-prefs.js" data-lang="en" data-theme="system"></script>
+<link rel="stylesheet" href="/shared/design/ui-personal.css">
+<link rel="stylesheet" href="/shared/design/ui-bars.css">
+<link rel="stylesheet" href="/shared/design/ui-controls.css">
+</head>
+<body>
+<div class="frame">
+  <header class="topbar">
+    <div class="brand"><span class="brand__mark" aria-hidden="true">◈</span><div><h1 data-i18n="title">Overview</h1><p class="brand__sub" data-i18n="tagline">The business at a glance, on this PC only</p></div></div>
+    <div class="topbar__actions"><label class="profile-pick"><span class="muted small hide-sm" data-i18n="profile">Profile</span> <select id="profile-pick" class="select"></select></label></div>
+  </header>
+  <main id="app" class="stack"></main>
+</div>
+<script type="module" src="js/app.mjs"></script>
+<script type="module" src="/shared/js/suite-bar.mjs?app=hub&header=x-hub-app"></script>
+</body>
+</html>

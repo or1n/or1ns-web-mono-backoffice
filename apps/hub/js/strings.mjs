@@ -1,0 +1,28 @@
+export const STRINGS = {
+  en: {
+    title: "Overview", tagline: "The business at a glance, on this PC only", profile: "Profile", couldNotLoad: "The overview could not be loaded", demo: "This is the made-up example business.", own: "Use my own business",
+    failed: "This part could not be read. Open the app to see why.",
+    invoices: "Invoices", openInvoices: "Open invoices", toReceive: "Still to receive", late: "Past due", drafts: "Drafts",
+    finance: "Business account", noBank: "No bank lines yet. Import the export of the business account.", balance: "On the account", aside: "Set aside for tax", available: "You can take", unchecked: "Lines to check",
+    books: "Books {year}", noYear: "No tax rules for {year} yet.", revenue: "Turnover", costs: "Costs", profit: "Profit", tax: "Tax on this profit alone", kor: "Small-business VAT limit used", korOver: "Over the small-business VAT limit", korNear: "Close to the small-business VAT limit",
+    documents: "Documents", noDocuments: "No business documents yet.", stored: "Stored", lateDue: "Deadlines past", nextDue: "Next deadline",
+    planner: "Tasks", openTasks: "Open", lateTasks: "Past due", noDated: "No tasks with a date.",
+    open: "Open {name}", yearlyAside: "Saved for yearly costs",
+    payments: "Payments", toConfirm: "Payments to confirm", unpaid: "Not paid yet", equipment: "Equipment", items: "Items", bookValue: "Book value", insured: "Insurance value", warrantySoon: "Warranty ends soon",
+    licences: "Licences", perYear: "Cost per year", renewSoon: "Renewals within 30 days", nextRenewal: "Next renewal", clients: "Client dossiers", clientCount: "Clients", incomplete: "Missing a paper",
+    deadlines: "Deadlines", openDeadlines: "Open", studio: "Studio profile", noProfile: "No studio profile yet.", versions: "Versions", lastSaved: "Last saved",
+  },
+  nl: {
+    title: "Overzicht", tagline: "De onderneming in één oogopslag, alleen op deze pc", profile: "Profiel", couldNotLoad: "Het overzicht kon niet worden geladen", demo: "Dit is de verzonnen voorbeeldonderneming.", own: "Mijn eigen onderneming gebruiken",
+    failed: "Dit onderdeel kon niet worden gelezen. Open de app om te zien waarom.",
+    invoices: "Facturen", openInvoices: "Openstaande facturen", toReceive: "Nog te ontvangen", late: "Te laat", drafts: "Concepten",
+    finance: "Zakelijke rekening", noBank: "Nog geen bankregels. Importeer de export van de zakelijke rekening.", balance: "Op de rekening", aside: "Reserveren voor belasting", available: "Je kunt opnemen", unchecked: "Te controleren regels",
+    books: "Boekhouding {year}", noYear: "Nog geen belastingregels voor {year}.", revenue: "Omzet", costs: "Kosten", profit: "Winst", tax: "Belasting over alleen deze winst", kor: "Van de KOR-grens gebruikt", korOver: "Boven de KOR-grens", korNear: "Dicht bij de KOR-grens",
+    documents: "Documenten", noDocuments: "Nog geen zakelijke documenten.", stored: "Opgeslagen", lateDue: "Verlopen termijnen", nextDue: "Volgende termijn",
+    planner: "Taken", openTasks: "Open", lateTasks: "Te laat", noDated: "Geen taken met een datum.",
+    open: "{name} openen", yearlyAside: "Gespaard voor jaarkosten",
+    payments: "Betalingen", toConfirm: "Te bevestigen", unpaid: "Nog niet betaald", equipment: "Apparatuur", items: "Stuks", bookValue: "Boekwaarde", insured: "Verzekerde waarde", warrantySoon: "Garantie loopt bijna af",
+    licences: "Licenties", perYear: "Kosten per jaar", renewSoon: "Verlengingen binnen 30 dagen", nextRenewal: "Volgende verlenging", clients: "Klantdossiers", clientCount: "Klanten", incomplete: "Mist een stuk",
+    deadlines: "Termijnen", openDeadlines: "Open", studio: "Studioprofiel", noProfile: "Nog geen studioprofiel.", versions: "Versies", lastSaved: "Laatst opgeslagen",
+  },
+};

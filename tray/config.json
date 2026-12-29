@@ -1,0 +1,95 @@
+{
+  "label": "MONO Backoffice",
+  "icon": "mono.ico",
+  "servers": [
+    {
+      "id": "mono",
+      "name": "MONO Backoffice apps",
+      "folder": ".",
+      "script": "server.mjs",
+      "port": 8791,
+      "watch": [
+        "../apps/hub",
+        "../apps/finance",
+        ".",
+        "../../apps/planner",
+        "../../apps/finance",
+        "../../apps/documents",
+        "../apps/invoices",
+        "../../apps/bookkeeping",
+        "../../apps/home-inventory",
+        "../../apps/app-inventory/licences.mjs",
+        "../../apps/app-inventory/server/licences-view.mjs",
+        "../../apps/resume",
+        "../../shared/js/register-view.mjs",
+        "../../shared/node",
+        "../../shared/js/csv.mjs",
+        "../../shared/js/i18n-app.mjs",
+        "../../shared/js/i18n.mjs",
+        "../../shared/js/i18n-dom.mjs",
+        "../../shared/js/suite-prefs.mjs",
+        "../../shared/js/suite-config.mjs",
+        "../../shared/js/i18n-shell.mjs",
+        "../../shared/js/money.mjs"
+      ],
+      "clientOnly": [
+        "**/js/app.mjs",
+        "**/js/app-*.mjs",
+        "**/planner/js/i18n.mjs",
+        "**/planner/js/i18n-strings.mjs",
+        "**/planner/js/i18n-strings-nl.mjs",
+        "**/invoices/js/render.mjs",
+        "**/invoices/js/store.mjs",
+        "**/finance/js/i18n*.mjs",
+        "**/finance/js/ctx.mjs",
+        "**/finance/js/format.mjs",
+        "**/hub/js/**",
+        "**/bookkeeping/js/**",
+        "**/documents/js/**",
+        "**/home-inventory/js/**",
+        "**/resume/js/app*.mjs",
+        "**/resume/js/i18n*.mjs",
+        "**/resume/js/render.mjs",
+        "**/resume/js/store.mjs"
+      ],
+      "pages": [
+        {
+          "name": "MONO Backoffice Overview",
+          "url": "http://127.0.0.1:8791/hub/"
+        },
+        {
+          "name": "MONO Backoffice Planner",
+          "url": "http://127.0.0.1:8791/planner/"
+        },
+        {
+          "name": "MONO Backoffice Finance",
+          "url": "http://127.0.0.1:8791/finance/"
+        },
+        {
+          "name": "MONO Backoffice Documents",
+          "url": "http://127.0.0.1:8791/documents/"
+        },
+        {
+          "name": "MONO Backoffice Invoices",
+          "url": "http://127.0.0.1:8791/invoices/"
+        },
+        {
+          "name": "MONO Backoffice Bookkeeping",
+          "url": "http://127.0.0.1:8791/bookkeeping/"
+        },
+        {
+          "name": "MONO Backoffice Equipment",
+          "url": "http://127.0.0.1:8791/home-inventory/"
+        },
+        {
+          "name": "MONO Backoffice Licences",
+          "url": "http://127.0.0.1:8791/app-inventory/"
+        },
+        {
+          "name": "MONO Backoffice Studio profile",
+          "url": "http://127.0.0.1:8791/resume/"
+        }
+      ]
+    }
+  ]
+}

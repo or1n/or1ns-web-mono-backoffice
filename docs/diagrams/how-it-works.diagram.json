@@ -1,0 +1,23 @@
+{
+  "title": "MONO Backoffice: how it works",
+  "subtitle": "One local server for the business apps, with its own data folder",
+  "alt": "How MONO Backoffice keeps the business apps and their data apart",
+  "columns": [
+    { "nodes": [ { "id": "b", "title": "Browser on this PC", "role": "source", "row": 0, "lines": ["pages use the shared UI"] } ] },
+    { "nodes": [ { "id": "s", "title": "Backoffice server", "role": "component", "row": 0, "lines": ["own process on localhost", "anyone else gets 404"] } ] },
+    { "nodes": [
+      { "id": "h", "title": "Overview", "role": "component", "row": 0, "lines": ["figures from each app,", "stores nothing"] },
+      { "id": "a", "title": "Business apps", "role": "component", "row": 1, "lines": ["Finance, Invoices, books,", "planner, documents,", "registers, profile"] } ] },
+    { "nodes": [
+      { "id": "d", "title": "Business data folder", "role": "store", "row": 0, "lines": ["outside every repository"] },
+      { "id": "p", "title": "Personal year overview", "role": "output", "row": 1, "lines": ["another suite on this PC"] } ] }
+  ],
+  "edges": [
+    { "from": "b", "to": "s", "label": "localhost" },
+    { "from": "s", "to": "h" },
+    { "from": "s", "to": "a" },
+    { "from": "h", "to": "d", "label": "reads" },
+    { "from": "a", "to": "d" },
+    { "from": "a", "to": "p", "label": "year feed", "style": "optional" }
+  ]
+}
